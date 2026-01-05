@@ -110,6 +110,7 @@ export enum GameMapType {
   TwoLakes = "Two Lakes",
   StraitOfHormuz = "Strait of Hormuz",
   Surrounded = "Surrounded",
+  Estonia = "Estonia"
 }
 
 export type GameMapName = keyof typeof GameMapType;
@@ -150,6 +151,7 @@ export const mapCategories: Record<string, GameMapType[]> = {
     GameMapType.Lemnos,
     GameMapType.TwoLakes,
     GameMapType.StraitOfHormuz,
+    GameMapType.Estonia,
   ],
   fantasy: [
     GameMapType.Pangaea,

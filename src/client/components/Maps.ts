@@ -47,6 +47,7 @@ export const MapDescription: Record<keyof typeof GameMapType, string> = {
   TwoLakes: "Two Lakes",
   StraitOfHormuz: "Strait of Hormuz",
   Surrounded: "Surrounded",
+  Estonia: "Estonia"
 };
 
 @customElement("map-display")

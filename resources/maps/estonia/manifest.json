@@ -1,0 +1,180 @@
+{
+  "map": {
+    "height": 2608,
+    "num_land_tiles": 6219432,
+    "width": 4096
+  },
+  "map16x": {
+    "height": 652,
+    "num_land_tiles": 380512,
+    "width": 1024
+  },
+  "map4x": {
+    "height": 1304,
+    "num_land_tiles": 1543262,
+    "width": 2048
+  },
+  "name": "estonia",
+  "nations": [
+    {
+      "coordinates": [
+        3565,
+        1056
+      ],
+      "flag": "xx",
+      "name": "Leningrad"
+    },
+    {
+      "coordinates": [
+        1298,
+        264
+      ],
+      "flag": "xx",
+      "name": "Uusimaa"
+    },
+    {
+      "coordinates": [
+        1035,
+        144
+      ],
+      "flag": "xx",
+      "name": "Finland Proper"
+    },
+    {
+      "coordinates": [
+        3359,
+        1906
+      ],
+      "flag": "xx",
+      "name": "Pskov"
+    },
+    {
+      "coordinates": [
+        3992,
+        1778
+      ],
+      "flag": "xx",
+      "name": "Novgorod"
+    },
+    {
+      "coordinates": [
+        2044,
+        1794
+      ],
+      "flag": "xx",
+      "name": "Viljandi"
+    },
+    {
+      "coordinates": [
+        3861,
+        421
+      ],
+      "flag": "xx",
+      "name": "City of St. Petersburg"
+    },
+    {
+      "coordinates": [
+        1724,
+        1807
+      ],
+      "flag": "xx",
+      "name": "P\u00e4rnu"
+    },
+    {
+      "coordinates": [
+        1786,
+        944
+      ],
+      "flag": "xx",
+      "name": "Harju"
+    },
+    {
+      "coordinates": [
+        2828,
+        1087
+      ],
+      "flag": "xx",
+      "name": "Ida-Viru"
+    },
+    {
+      "coordinates": [
+        2596,
+        1716
+      ],
+      "flag": "xx",
+      "name": "Tartu"
+    },
+    {
+      "coordinates": [
+        2368,
+        1002
+      ],
+      "flag": "xx",
+      "name": "L\u00e4\u00e4ne-Viru"
+    },
+    {
+      "coordinates": [
+        1653,
+        1269
+      ],
+      "flag": "xx",
+      "name": "Rapla"
+    },
+    {
+      "coordinates": [
+        2492,
+        1457
+      ],
+      "flag": "xx",
+      "name": "J\u00f5geva"
+    },
+    {
+      "coordinates": [
+        624,
+        1832
+      ],
+      "flag": "xx",
+      "name": "Saare"
+    },
+    {
+      "coordinates": [
+        2104,
+        1266
+      ],
+      "flag": "xx",
+      "name": "J\u00e4rva"
+    },
+    {
+      "coordinates": [
+        1258,
+        1313
+      ],
+      "flag": "xx",
+      "name": "L\u00e4\u00e4ne"
+    },
+    {
+      "coordinates": [
+        2645,
+        2274
+      ],
+      "flag": "xx",
+      "name": "V\u00f5ru"
+    },
+    {
+      "coordinates": [
+        2700,
+        2021
+      ],
+      "flag": "xx",
+      "name": "P\u00f5lva"
+    },
+    {
+      "coordinates": [
+        2712,
+        2486
+      ],
+      "flag": "xx",
+      "name": "Aluksne"
+    }
+  ]
+}
